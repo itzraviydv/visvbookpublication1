@@ -1,292 +1,733 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VISHV BOOK PUBLICATION | Work From Home Book Writing Projects</title>
+    
+    <!-- Google Font: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brandGreen: '#22c55e',
+                        brandDarkGreen: '#15803d',
+                        telegramBlue: '#229ED9',
+                        telegramDark: '#0088cc',
+                        darkNavy: '#0f172a',
+                        softMint: '#f0fdf4',
+                    }
+                }
+            }
+        }
+    </script>
 
-<!-- Meta Pixel Code -->
-<script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '1177141964737463');
-fbq('track', 'PageView');
-</script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1177141964737463&ev=PageView&noscript=1"
-/></noscript>
-<!-- End Meta Pixel Code -->
+    <!-- Meta Pixel Code -->
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1833165532151026');
+    fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=1833165532151026&ev=PageView&noscript=1"
+    /></noscript>
+    <!-- End Meta Pixel Code -->
 
-
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Official Study Hub - Gotam Jha</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-      -webkit-tap-highlight-color: transparent;
-    }
-
-    body {
-      background-color: #0b111e;
-      color: #ffffff;
-      min-height: 100vh;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      padding: 20px 16px;
-    }
-
-    /* Main Container Card */
-    .card {
-      background: linear-gradient(180deg, #121929 0%, #0d1424 100%);
-      border: 1px solid #1e293b;
-      border-radius: 28px;
-      width: 100%;
-      max-width: 380px;
-      padding: 32px 20px 28px;
-      text-align: center;
-      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.45);
-      position: relative;
-    }
-
-    /* Top Badge */
-    .top-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 6px 14px;
-      border-radius: 999px;
-      border: 1px solid #7c5826;
-      background: rgba(30, 24, 16, 0.6);
-      color: #e5b364;
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 1px;
-      text-transform: uppercase;
-      margin-bottom: 24px;
-    }
-
-    .status-dot {
-      width: 6px;
-      height: 6px;
-      background-color: #22c55e;
-      border-radius: 50%;
-      box-shadow: 0 0 8px #22c55e;
-    }
-
-    /* Profile Avatar Section */
-    .avatar-wrapper {
-      position: relative;
-      width: 108px;
-      height: 108px;
-      margin: 0 auto 16px;
-    }
-
-    .avatar-img {
-      width: 100%;
-      height: 100%;
-      border-radius: 22px;
-      object-fit: cover;
-      border: 2px solid #334155;
-      display: block;
-      background-color: #1e293b;
-    }
-
-    /* Verified Badge */
-    .verified-badge {
-      position: absolute;
-      bottom: -6px;
-      right: -6px;
-      width: 26px;
-      height: 26px;
-      background: #0284c7;
-      border-radius: 50%;
-      border: 2px solid #0f172a;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.3);
-    }
-
-    .verified-badge svg {
-      width: 14px;
-      height: 14px;
-      fill: #ffffff;
-    }
-
-    /* Titles */
-    .mentor-title {
-      color: #f59e0b;
-      font-size: 13.5px;
-      font-weight: 600;
-      letter-spacing: 0.2px;
-      margin-bottom: 12px;
-    }
-
-    .main-heading {
-      font-size: 20px;
-      line-height: 1.35;
-      font-weight: 700;
-      color: #f8fafc;
-      margin-bottom: 20px;
-      padding: 0 4px;
-    }
-
-    /* Pill Badges */
-    .pill-container {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 8px;
-      margin-bottom: 24px;
-    }
-
-    .pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      background: #151f32;
-      border: 1px solid #1e2d4a;
-      padding: 7px 12px;
-      border-radius: 10px;
-      font-size: 12.5px;
-      font-weight: 500;
-      color: #cbd5e1;
-    }
-
-    .pill svg {
-      width: 14px;
-      height: 14px;
-      flex-shrink: 0;
-    }
-
-    /* CTA Button */
-    .cta-btn {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      width: 100%;
-      padding: 15px 20px;
-      border-radius: 14px;
-      background: linear-gradient(180deg, #38bdf8 0%, #2563eb 100%);
-      color: #ffffff;
-      font-size: 16px;
-      font-weight: 700;
-      text-decoration: none;
-      box-shadow: 0 8px 24px rgba(37, 99, 235, 0.4);
-      transition: transform 0.15s ease, box-shadow 0.15s ease;
-      cursor: pointer;
-    }
-
-    .cta-btn:active {
-      transform: scale(0.98);
-      box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
-    }
-
-    .cta-btn svg {
-      width: 22px;
-      height: 22px;
-      fill: #ffffff;
-    }
-
-    /* Footer Guarantee */
-    .footer-note {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 6px;
-      margin-top: 18px;
-      font-size: 12px;
-      color: #64748b;
-      font-weight: 500;
-    }
-
-    .footer-note svg {
-      width: 14px;
-      height: 14px;
-      fill: #22c55e;
-    }
-  </style>
+    <style>
+        /* Smooth FAQ accordion animation */
+        .accordion-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out, padding 0.3s ease-out;
+        }
+        .accordion-item.active .accordion-content {
+            max-height: 220px;
+        }
+        .accordion-item.active .accordion-icon {
+            transform: rotate(180deg);
+        }
+        .accordion-icon {
+            transition: transform 0.3s ease;
+        }
+    </style>
 </head>
-<body>
+<body class="bg-slate-50 text-slate-900 antialiased selection:bg-green-200 selection:text-green-900 overflow-x-hidden">
 
-  <div class="card">
-    <!-- Top Pill Badge -->
-    <div class="top-badge">
-      <span class="status-dot"></span>
-      OFFICIAL STUDY HUB
-    </div>
+    <!-- 1. Sticky Top Header -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-green-100 shadow-sm">
+        <div class="max-w-5xl mx-auto px-4 py-3 flex items-center justify-between gap-2">
+            <!-- Brand Logo Text -->
+            <a href="#" class="font-extrabold text-[15px] sm:text-lg tracking-tight text-brandDarkGreen leading-tight">
+                VISHV BOOK PUBLICATION
+            </a>
+            <!-- Header Telegram Button -->
+            <a href="https://t.me/+2DVOtPntjaMyZTM1" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center gap-1.5 bg-telegramBlue hover:bg-telegramDark active:scale-95 text-white text-xs sm:text-sm font-semibold px-3.5 py-2 sm:px-4 sm:py-2 rounded-full shadow-md shadow-sky-200 transition-all shrink-0">
+                <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+                </svg>
+                <span>Join Telegram</span>
+            </a>
+        </div>
+    </header>
 
-    <!-- ==================== PROFILE IMAGE SECTION ==================== -->
-    <!-- GitHub par apni image upload karke uska naam profile.png rakh dein, ya niche src change karein -->
-    <div class="avatar-wrapper">
-      <img src="gautamm.jpeg" alt="Profile" class="avatar-img" onerror="this.src='https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=300&auto=format&fit=crop&q=80'">
-      
-      <!-- Verified Tick Badge -->
-      <div class="verified-badge">
-        <svg viewBox="0 0 24 24">
-          <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
-        </svg>
-      </div>
-    </div>
-    <!-- ============================================================== -->
+    <main>
+        <!-- 2. Hero Section -->
+        <section class="bg-gradient-to-b from-softMint via-green-50/60 to-white pt-8 pb-10 px-4 border-b border-green-100/70">
+            <div class="max-w-5xl mx-auto flex flex-col md:flex-row items-center gap-8">
+                <!-- Left Copy -->
+                <div class="w-full md:w-1/2 text-center md:text-left">
+                    <!-- Pill Badge -->
+                    <div class="inline-flex items-center gap-1.5 bg-green-100 border border-green-200 text-brandDarkGreen text-xs font-bold px-3.5 py-1.5 rounded-full mb-4 shadow-sm">
+                        <span class="w-2 h-2 rounded-full bg-brandGreen animate-pulse"></span>
+                        100% Verified Remote Work
+                    </div>
 
-    <!-- Subtitle & Title -->
-    <div class="mentor-title">Gotam Jha &bull; Educator &amp; Mentor</div>
-    <h1 class="main-heading">Daily Free Study Notes, PDFs &amp; Exam Updates</h1>
+                    <!-- Headline -->
+                    <h1 class="text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-[1.15] text-darkNavy mb-4">
+                        Work From Home <br class="hidden sm:inline">
+                        <span class="text-brandGreen block mt-1">Book Writing Projects</span>
+                    </h1>
 
-    <!-- Feature Pills -->
-    <div class="pill-container">
-      <div class="pill">
-        <svg fill="none" stroke="#38bdf8" stroke-width="2" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
-        </svg>
-        Handwritten PDFs
-      </div>
+                    <!-- Subtext -->
+                    <p class="text-slate-600 text-sm sm:text-base leading-relaxed max-w-md mx-auto md:mx-0 mb-6">
+                        Join India's Trusted Publication Company. Earn up to <strong class="text-darkNavy font-bold">₹28,000 per Project</strong> by completing book writing assignments from home.
+                    </p>
 
-      <div class="pill">
-        <svg fill="none" stroke="#fbbf24" stroke-width="2" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path>
-        </svg>
-        Daily Quizzes
-      </div>
+                    <!-- Primary CTA Button -->
+                    <a href="https://t.me/+2DVOtPntjaMyZTM1" target="_blank" rel="noopener noreferrer"
+                       class="inline-flex items-center justify-center gap-2.5 w-full sm:w-auto bg-telegramBlue hover:bg-telegramDark active:scale-[0.98] text-white font-bold text-base px-8 py-3.5 rounded-full shadow-lg shadow-sky-200/80 transition-all">
+                        <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+                        </svg>
+                        <span>Join Telegram</span>
+                    </a>
+                </div>
 
-      <div class="pill">
-        <svg fill="none" stroke="#4ade80" stroke-width="2" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9"></path>
-        </svg>
-        Exam Alerts
-      </div>
-    </div>
+                <!-- Right Hero Visual Card -->
+                <div class="w-full md:w-1/2">
+                    <div class="relative bg-white p-2.5 rounded-3xl shadow-xl shadow-green-900/5 border-2 border-white">
+                        <!-- Verified Badge Overlay -->
+                        <div class="absolute top-5 right-5 z-10 inline-flex items-center gap-1 bg-white/95 backdrop-blur px-3 py-1 rounded-full shadow-md border border-green-100 text-xs font-bold text-brandDarkGreen">
+                            <svg class="w-3.5 h-3.5 text-brandGreen" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                            </svg>
+                            Verified Publisher
+                        </div>
+                        <!-- Visual Illustration / Placeholder -->
+                        <div class="rounded-2xl overflow-hidden bg-gradient-to-br from-emerald-50 via-green-50 to-teal-50 aspect-[4/3] flex flex-col items-center justify-center p-6 text-center relative">
+                            <!-- Decorative background circles -->
+                            <div class="absolute -top-8 -left-8 w-32 h-32 rounded-full bg-green-200/30"></div>
+                            <div class="absolute -bottom-8 -right-8 w-36 h-36 rounded-full bg-emerald-200/30"></div>
+                            
+                            <!-- Publishing Team & Books SVG Illustration -->
+                            <svg class="w-44 h-36 sm:w-52 sm:h-40 relative z-10 drop-shadow-sm" viewBox="0 0 260 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <!-- Background frame -->
+                                <rect x="20" y="15" width="220" height="150" rx="18" fill="#ffffff" stroke="#bbf7d0" stroke-width="2"/>
+                                <!-- Left Team Member -->
+                                <circle cx="72" cy="64" r="18" fill="#fde68a"/>
+                                <path d="M48 135c0-18 10.7-32 24-32s24 14 24 32v10H48v-10z" fill="#38bdf8"/>
+                                <!-- Book held by left -->
+                                <rect x="64" y="102" width="26" height="34" rx="3" fill="#991b1b"/>
+                                <rect x="68" y="108" width="18" height="3" rx="1.5" fill="#fde68a"/>
+                                <rect x="68" y="114" width="14" height="2" rx="1" fill="#fecaca"/>
+                                <!-- Center Team Member -->
+                                <circle cx="130" cy="54" r="20" fill="#fed7aa"/>
+                                <path d="M100 140c0-22 13.4-38 30-38s30 16 30 38v5h-60v-5z" fill="#1e293b"/>
+                                <path d="M124 102l6 14 6-14h-12z" fill="#22c55e"/>
+                                <!-- Right Team Member -->
+                                <circle cx="188" cy="64" r="18" fill="#fde68a"/>
+                                <path d="M164 135c0-18 10.7-32 24-32s24 14 24 32v10h-48v-10z" fill="#34d399"/>
+                                <!-- Certificate / Book held by right -->
+                                <rect x="170" y="102" width="26" height="34" rx="3" fill="#7c2d12"/>
+                                <rect x="174" y="108" width="18" height="3" rx="1.5" fill="#fef08a"/>
+                                <circle cx="183" cy="123" r="4" fill="#fbbf24"/>
+                                <!-- Check badge bottom -->
+                                <rect x="85" y="138" width="90" height="22" rx="11" fill="#22c55e"/>
+                                <text x="130" y="153" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-size="10" font-weight="700">OFFICIAL TEAM</text>
+                            </svg>
+                            <p class="relative z-10 text-xs font-semibold text-brandDarkGreen mt-2">
+                                Vishv Book Publication • Author &amp; Writer Network
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-    <!-- Telegram CTA Button -->
-    <a href="https://t.me/+GTSuDH43HV80Nzk1" class="cta-btn" target="_blank" rel="noopener noreferrer">
-      <svg viewBox="0 0 24 24">
-        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 00-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z"/>
-      </svg>
-      Join Telegram Channel
-    </a>
+        <!-- 3. Trust Bar -->
+        <section class="bg-white border-b border-slate-100 py-4 px-4">
+            <div class="max-w-5xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4">
+                <div class="flex items-center justify-center gap-2 py-2 px-3 rounded-xl bg-green-50/60 border border-green-100/80">
+                    <svg class="w-4 h-4 text-brandGreen shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                    </svg>
+                    <span class="text-xs sm:text-sm font-semibold text-slate-800">Verified Company</span>
+                </div>
+                <div class="flex items-center justify-center gap-2 py-2 px-3 rounded-xl bg-green-50/60 border border-green-100/80">
+                    <svg class="w-4 h-4 text-brandGreen shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/>
+                    </svg>
+                    <span class="text-xs sm:text-sm font-semibold text-slate-800">Secure Payments</span>
+                </div>
+                <div class="flex items-center justify-center gap-2 py-2 px-3 rounded-xl bg-green-50/60 border border-green-100/80">
+                    <svg class="w-4 h-4 text-brandGreen shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/>
+                    </svg>
+                    <span class="text-xs sm:text-sm font-semibold text-slate-800">Work From Home</span>
+                </div>
+                <div class="flex items-center justify-center gap-2 py-2 px-3 rounded-xl bg-green-50/60 border border-green-100/80">
+                    <svg class="w-4 h-4 text-brandGreen shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/>
+                    </svg>
+                    <span class="text-xs sm:text-sm font-semibold text-slate-800">Professional Team</span>
+                </div>
+            </div>
+        </section>
 
-    <!-- Trust Footer -->
-    <div class="footer-note">
-      <svg viewBox="0 0 24 24">
-        <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
-      </svg>
-      100% Free Educational Resources
-    </div>
-  </div>
+        <!-- 4. Why Choose VISHV BOOK PUBLICATION? -->
+        <section class="py-12 px-4 bg-slate-50">
+            <div class="max-w-5xl mx-auto">
+                <div class="text-center mb-8">
+                    <p class="text-[11px] sm:text-xs font-extrabold tracking-widest uppercase text-brandGreen mb-2">
+                        YOUR FUTURE AWAITS
+                    </p>
+                    <h2 class="text-2xl sm:text-3xl font-black text-darkNavy tracking-tight">
+                        Why Choose VISHV BOOK PUBLICATION?
+                    </h2>
+                </div>
 
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                    <!-- Card 1 -->
+                    <div class="bg-white rounded-2xl p-5 border border-slate-100 shadow-sm hover:shadow-md transition-shadow">
+                        <div class="w-10 h-10 rounded-xl bg-green-100 text-brandDarkGreen flex items-center justify-center mb-3.5">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3"/>
+                            </svg>
+                        </div>
+                        <h3 class="font-bold text-darkNavy text-base mb-1.5">Genuine Work From Home</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Experience 100% safe, reliable, and authentic book writing projects designed for remote fulfillment.
+                        </p>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="bg-white rounded-2xl p-5 border border-slate-100 shadow-sm hover:shadow-md transition-shadow">
+                        <div class="w-10 h-10 rounded-xl bg-green-100 text-brandDarkGreen flex items-center justify-center mb-3.5">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                        </div>
+                        <h3 class="font-bold text-darkNavy text-base mb-1.5">Flexible Working Hours</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Work on your own terms. Decide when you want to write and balance your work seamlessly with life.
+                        </p>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="bg-white rounded-2xl p-5 border border-slate-100 shadow-sm hover:shadow-md transition-shadow">
+                        <div class="w-10 h-10 rounded-xl bg-green-100 text-brandDarkGreen flex items-center justify-center mb-3.5">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                            </svg>
+                        </div>
+                        <h3 class="font-bold text-darkNavy text-base mb-1.5">No Office Visit Required</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Entire hiring, training, assignment delivery, and support happen digitally from start to finish.
+                        </p>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="bg-white rounded-2xl p-5 border border-slate-100 shadow-sm hover:shadow-md transition-shadow">
+                        <div class="w-10 h-10 rounded-xl bg-green-100 text-brandDarkGreen flex items-center justify-center mb-3.5">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M17 9V7a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2m2 4h10a2 2 0 002-2v-6a2 2 0 00-2-2H9a2 2 0 00-2 2v6a2 2 0 002 2zm7-5a2 2 0 11-4 0 2 2 0 014 0z"/>
+                            </svg>
+                        </div>
+                        <h3 class="font-bold text-darkNavy text-base mb-1.5">Timely Payment</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Receive guaranteed, prompt payment instantly to your bank account upon project approval.
+                        </p>
+                    </div>
+
+                    <!-- Card 5 -->
+                    <div class="bg-white rounded-2xl p-5 border border-slate-100 shadow-sm hover:shadow-md transition-shadow">
+                        <div class="w-10 h-10 rounded-xl bg-green-100 text-brandDarkGreen flex items-center justify-center mb-3.5">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
+                            </svg>
+                        </div>
+                        <h3 class="font-bold text-darkNavy text-base mb-1.5">Beginner Friendly</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            No prior publishing or professional writing experience required. Complete layouts and instructions are provided.
+                        </p>
+                    </div>
+
+                    <!-- Card 6 -->
+                    <div class="bg-white rounded-2xl p-5 border border-slate-100 shadow-sm hover:shadow-md transition-shadow">
+                        <div class="w-10 h-10 rounded-xl bg-green-100 text-brandDarkGreen flex items-center justify-center mb-3.5">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                        </div>
+                        <h3 class="font-bold text-darkNavy text-base mb-1.5">Work from Anywhere</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Work from any location in India using your laptop, tablet or smartphone without any hassle.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Available Book Projects & Rewards -->
+        <section class="py-12 px-4 bg-white border-y border-slate-100">
+            <div class="max-w-5xl mx-auto">
+                <div class="text-center mb-8">
+                    <p class="text-[11px] sm:text-xs font-extrabold tracking-widest uppercase text-brandGreen mb-2">
+                        FLEXIBLE ASSIGNMENTS
+                    </p>
+                    <h2 class="text-2xl sm:text-3xl font-black text-darkNavy tracking-tight">
+                        Available Book Projects &amp; Rewards
+                    </h2>
+                </div>
+
+                <!-- Mobile-friendly Cards (shown on small screens) -->
+                <div class="grid grid-cols-1 gap-3.5 md:hidden">
+                    <!-- Project 1 -->
+                    <div class="bg-softMint/50 border border-green-100 rounded-2xl p-4 flex items-center justify-between gap-3">
+                        <div>
+                            <div class="font-extrabold text-darkNavy text-base">Project 1</div>
+                            <div class="text-xs text-slate-600 mt-0.5">50 Pages (Front+Back=100)</div>
+                            <div class="inline-flex items-center gap-1 text-[11px] font-semibold text-slate-500 mt-1.5">
+                                <svg class="w-3.5 h-3.5 text-brandGreen" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                                7 Days
+                            </div>
+                        </div>
+                        <span class="bg-green-100 text-brandDarkGreen font-extrabold text-sm px-3.5 py-2 rounded-full border border-green-200 shrink-0">
+                            ₹13,500
+                        </span>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="bg-softMint/50 border border-green-100 rounded-2xl p-4 flex items-center justify-between gap-3">
+                        <div>
+                            <div class="font-extrabold text-darkNavy text-base">Project 2</div>
+                            <div class="text-xs text-slate-600 mt-0.5">80 Pages (Front+Back=160)</div>
+                            <div class="inline-flex items-center gap-1 text-[11px] font-semibold text-slate-500 mt-1.5">
+                                <svg class="w-3.5 h-3.5 text-brandGreen" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                                10 Days
+                            </div>
+                        </div>
+                        <span class="bg-green-100 text-brandDarkGreen font-extrabold text-sm px-3.5 py-2 rounded-full border border-green-200 shrink-0">
+                            ₹18,000
+                        </span>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="bg-softMint/50 border border-green-100 rounded-2xl p-4 flex items-center justify-between gap-3">
+                        <div>
+                            <div class="font-extrabold text-darkNavy text-base">Project 3</div>
+                            <div class="text-xs text-slate-600 mt-0.5">120 Pages (Front+Back=240)</div>
+                            <div class="inline-flex items-center gap-1 text-[11px] font-semibold text-slate-500 mt-1.5">
+                                <svg class="w-3.5 h-3.5 text-brandGreen" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                                15 Days
+                            </div>
+                        </div>
+                        <span class="bg-green-100 text-brandDarkGreen font-extrabold text-sm px-3.5 py-2 rounded-full border border-green-200 shrink-0">
+                            ₹22,000
+                        </span>
+                    </div>
+
+                    <!-- Project 4 -->
+                    <div class="bg-green-50 border border-green-200 rounded-2xl p-4 flex items-center justify-between gap-3 shadow-sm">
+                        <div>
+                            <div class="font-extrabold text-darkNavy text-base flex items-center gap-2">
+                                Project 4
+                                <span class="text-[10px] bg-brandGreen text-white px-2 py-0.5 rounded-full font-bold">TOP</span>
+                            </div>
+                            <div class="text-xs text-slate-600 mt-0.5">160 Pages (Front+Back=320)</div>
+                            <div class="inline-flex items-center gap-1 text-[11px] font-semibold text-slate-500 mt-1.5">
+                                <svg class="w-3.5 h-3.5 text-brandGreen" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                                20 Days
+                            </div>
+                        </div>
+                        <span class="bg-green-200 text-brandDarkGreen font-extrabold text-sm px-3.5 py-2 rounded-full border border-green-300 shrink-0">
+                            ₹28,000
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Desktop Table (shown on md+) -->
+                <div class="hidden md:block overflow-hidden rounded-2xl border border-green-100 shadow-sm">
+                    <table class="w-full text-left border-collapse">
+                        <thead>
+                            <tr class="bg-softMint border-b border-green-100 text-xs uppercase tracking-wider text-brandDarkGreen font-bold">
+                                <th class="py-4 px-6">Project</th>
+                                <th class="py-4 px-6">Pages</th>
+                                <th class="py-4 px-6">Duration</th>
+                                <th class="py-4 px-6 text-right">Reward</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-100 text-sm">
+                            <tr class="hover:bg-green-50/40 transition-colors">
+                                <td class="py-4 px-6 font-bold text-darkNavy">Project 1</td>
+                                <td class="py-4 px-6 text-slate-600">50 Pages (Front+Back=100)</td>
+                                <td class="py-4 px-6 text-slate-600">7 Days</td>
+                                <td class="py-4 px-6 text-right">
+                                    <span class="inline-block bg-green-100 text-brandDarkGreen font-extrabold px-4 py-1.5 rounded-full">₹13,500</span>
+                                </td>
+                            </tr>
+                            <tr class="hover:bg-green-50/40 transition-colors">
+                                <td class="py-4 px-6 font-bold text-darkNavy">Project 2</td>
+                                <td class="py-4 px-6 text-slate-600">80 Pages (Front+Back=160)</td>
+                                <td class="py-4 px-6 text-slate-600">10 Days</td>
+                                <td class="py-4 px-6 text-right">
+                                    <span class="inline-block bg-green-100 text-brandDarkGreen font-extrabold px-4 py-1.5 rounded-full">₹18,000</span>
+                                </td>
+                            </tr>
+                            <tr class="hover:bg-green-50/40 transition-colors">
+                                <td class="py-4 px-6 font-bold text-darkNavy">Project 3</td>
+                                <td class="py-4 px-6 text-slate-600">120 Pages (Front+Back=240)</td>
+                                <td class="py-4 px-6 text-slate-600">15 Days</td>
+                                <td class="py-4 px-6 text-right">
+                                    <span class="inline-block bg-green-100 text-brandDarkGreen font-extrabold px-4 py-1.5 rounded-full">₹22,000</span>
+                                </td>
+                            </tr>
+                            <tr class="bg-green-50/30 hover:bg-green-50/70 transition-colors">
+                                <td class="py-4 px-6 font-bold text-darkNavy">Project 4</td>
+                                <td class="py-4 px-6 text-slate-600">160 Pages (Front+Back=320)</td>
+                                <td class="py-4 px-6 text-slate-600">20 Days</td>
+                                <td class="py-4 px-6 text-right">
+                                    <span class="inline-block bg-green-200 text-brandDarkGreen font-extrabold px-4 py-1.5 rounded-full">₹28,000</span>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Simple 4-Step Process -->
+        <section class="py-12 px-4 bg-slate-50">
+            <div class="max-w-5xl mx-auto">
+                <div class="text-center mb-8">
+                    <p class="text-[11px] sm:text-xs font-extrabold tracking-widest uppercase text-brandGreen mb-2">
+                        HOW IT WORKS
+                    </p>
+                    <h2 class="text-2xl sm:text-3xl font-black text-darkNavy tracking-tight">
+                        Simple 4-Step Process
+                    </h2>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                    <!-- Step 1 -->
+                    <div class="bg-white rounded-2xl p-5 border border-slate-100 shadow-sm relative">
+                        <div class="w-9 h-9 rounded-full bg-brandGreen text-white font-black text-sm flex items-center justify-center mb-3 shadow-sm shadow-green-200">1</div>
+                        <h3 class="font-bold text-darkNavy text-base mb-1.5">Join Telegram</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Join our official channel to view all active openings and connect with supervisors.
+                        </p>
+                    </div>
+                    <!-- Step 2 -->
+                    <div class="bg-white rounded-2xl p-5 border border-slate-100 shadow-sm relative">
+                        <div class="w-9 h-9 rounded-full bg-brandGreen text-white font-black text-sm flex items-center justify-center mb-3 shadow-sm shadow-green-200">2</div>
+                        <h3 class="font-bold text-darkNavy text-base mb-1.5">Receive Project</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Get your assigned manuscript, guidelines, template, and reference materials.
+                        </p>
+                    </div>
+                    <!-- Step 3 -->
+                    <div class="bg-white rounded-2xl p-5 border border-slate-100 shadow-sm relative">
+                        <div class="w-9 h-9 rounded-full bg-brandGreen text-white font-black text-sm flex items-center justify-center mb-3 shadow-sm shadow-green-200">3</div>
+                        <h3 class="font-bold text-darkNavy text-base mb-1.5">Complete Writing</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Write down the project details as requested and submit within the designated timeframe.
+                        </p>
+                    </div>
+                    <!-- Step 4 -->
+                    <div class="bg-white rounded-2xl p-5 border border-slate-100 shadow-sm relative">
+                        <div class="w-9 h-9 rounded-full bg-brandGreen text-white font-black text-sm flex items-center justify-center mb-3 shadow-sm shadow-green-200">4</div>
+                        <h3 class="font-bold text-darkNavy text-base mb-1.5">Get Paid</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Receive payment instantly on successful verification of your submission.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. Stats Banner -->
+        <section class="px-4 py-6 bg-slate-50">
+            <div class="max-w-5xl mx-auto bg-darkNavy rounded-3xl p-6 sm:p-10 shadow-xl text-center">
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6 sm:gap-8">
+                    <div>
+                        <div class="text-3xl sm:text-4xl font-black text-brandGreen tracking-tight">2500+</div>
+                        <div class="text-slate-300 text-xs sm:text-sm font-medium mt-1">Happy Clients</div>
+                    </div>
+                    <div>
+                        <div class="text-3xl sm:text-4xl font-black text-brandGreen tracking-tight">5200+</div>
+                        <div class="text-slate-300 text-xs sm:text-sm font-medium mt-1">Projects Completed</div>
+                    </div>
+                    <div>
+                        <div class="text-3xl sm:text-4xl font-black text-brandGreen tracking-tight">98%</div>
+                        <div class="text-slate-300 text-xs sm:text-sm font-medium mt-1">Success Rate</div>
+                    </div>
+                    <div>
+                        <div class="text-3xl sm:text-4xl font-black text-brandGreen tracking-tight">24×7</div>
+                        <div class="text-slate-300 text-xs sm:text-sm font-medium mt-1">Support</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. Testimonials -->
+        <section class="py-12 px-4 bg-white">
+            <div class="max-w-5xl mx-auto">
+                <div class="text-center mb-8">
+                    <p class="text-[11px] sm:text-xs font-extrabold tracking-widest uppercase text-brandGreen mb-2">
+                        TESTIMONIALS
+                    </p>
+                    <h2 class="text-2xl sm:text-3xl font-black text-darkNavy tracking-tight">
+                        What Our Writers Say
+                    </h2>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                    <!-- Review 1 -->
+                    <div class="bg-slate-50 rounded-2xl p-5 border border-slate-100">
+                        <div class="flex items-center gap-3 mb-3">
+                            <div class="w-10 h-10 rounded-full bg-emerald-100 text-emerald-700 font-bold text-sm flex items-center justify-center shrink-0">AK</div>
+                            <div>
+                                <div class="font-bold text-darkNavy text-sm leading-tight">Arun Kumar</div>
+                                <div class="text-xs text-slate-500">Part-Time Writer</div>
+                            </div>
+                        </div>
+                        <div class="flex gap-0.5 text-brandGreen mb-2 text-sm">★★★★★</div>
+                        <p class="text-slate-700 text-sm italic">"Very genuine work and payment received on time."</p>
+                    </div>
+
+                    <!-- Review 2 -->
+                    <div class="bg-slate-50 rounded-2xl p-5 border border-slate-100">
+                        <div class="flex items-center gap-3 mb-3">
+                            <div class="w-10 h-10 rounded-full bg-sky-100 text-sky-700 font-bold text-sm flex items-center justify-center shrink-0">SS</div>
+                            <div>
+                                <div class="font-bold text-darkNavy text-sm leading-tight">Sneha Sharma</div>
+                                <div class="text-xs text-slate-500">Housewife / Writer</div>
+                            </div>
+                        </div>
+                        <div class="flex gap-0.5 text-brandGreen mb-2 text-sm">★★★★★</div>
+                        <p class="text-slate-700 text-sm italic">"Best publication company for writing jobs."</p>
+                    </div>
+
+                    <!-- Review 3 -->
+                    <div class="bg-slate-50 rounded-2xl p-5 border border-slate-100">
+                        <div class="flex items-center gap-3 mb-3">
+                            <div class="w-10 h-10 rounded-full bg-amber-100 text-amber-700 font-bold text-sm flex items-center justify-center shrink-0">RG</div>
+                            <div>
+                                <div class="font-bold text-darkNavy text-sm leading-tight">Rohan Gupta</div>
+                                <div class="text-xs text-slate-500">College Student</div>
+                            </div>
+                        </div>
+                        <div class="flex gap-0.5 text-brandGreen mb-2 text-sm">★★★★★</div>
+                        <p class="text-slate-700 text-sm italic">"Easy process and friendly support."</p>
+                    </div>
+
+                    <!-- Review 4 -->
+                    <div class="bg-slate-50 rounded-2xl p-5 border border-slate-100">
+                        <div class="flex items-center gap-3 mb-3">
+                            <div class="w-10 h-10 rounded-full bg-purple-100 text-purple-700 font-bold text-sm flex items-center justify-center shrink-0">MN</div>
+                            <div>
+                                <div class="font-bold text-darkNavy text-sm leading-tight">Meera Nair</div>
+                                <div class="text-xs text-slate-500">Freelance Copywriter</div>
+                            </div>
+                        </div>
+                        <div class="flex gap-0.5 text-brandGreen mb-2 text-sm">★★★★★</div>
+                        <p class="text-slate-700 text-sm italic">"Completed my first project successfully."</p>
+                    </div>
+
+                    <!-- Review 5 -->
+                    <div class="bg-slate-50 rounded-2xl p-5 border border-slate-100">
+                        <div class="flex items-center gap-3 mb-3">
+                            <div class="w-10 h-10 rounded-full bg-rose-100 text-rose-700 font-bold text-sm flex items-center justify-center shrink-0">SP</div>
+                            <div>
+                                <div class="font-bold text-darkNavy text-sm leading-tight">Sanjay Patel</div>
+                                <div class="text-xs text-slate-500">Educator</div>
+                            </div>
+                        </div>
+                        <div class="flex gap-0.5 text-brandGreen mb-2 text-sm">★★★★★</div>
+                        <p class="text-slate-700 text-sm italic">"Highly recommended."</p>
+                    </div>
+
+                    <!-- Review 6 -->
+                    <div class="bg-slate-50 rounded-2xl p-5 border border-slate-100">
+                        <div class="flex items-center gap-3 mb-3">
+                            <div class="w-10 h-10 rounded-full bg-teal-100 text-teal-700 font-bold text-sm flex items-center justify-center shrink-0">PD</div>
+                            <div>
+                                <div class="font-bold text-darkNavy text-sm leading-tight">Pooja Deshmukh</div>
+                                <div class="text-xs text-slate-500">Content Creator</div>
+                            </div>
+                        </div>
+                        <div class="flex gap-0.5 text-brandGreen mb-2 text-sm">★★★★★</div>
+                        <p class="text-slate-700 text-sm italic">"Professional team."</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 9. Frequently Asked Questions -->
+        <section class="py-12 px-4 bg-slate-50 border-t border-slate-100">
+            <div class="max-w-3xl mx-auto">
+                <div class="text-center mb-8">
+                    <p class="text-[11px] sm:text-xs font-extrabold tracking-widest uppercase text-brandGreen mb-2">
+                        GOT QUESTIONS?
+                    </p>
+                    <h2 class="text-2xl sm:text-3xl font-black text-darkNavy tracking-tight">
+                        Frequently Asked Questions
+                    </h2>
+                </div>
+
+                <div class="space-y-3" id="faq-container">
+                    <!-- FAQ 1 -->
+                    <div class="accordion-item bg-white rounded-2xl border border-slate-200/70 overflow-hidden shadow-sm">
+                        <button type="button" class="accordion-trigger w-full flex items-center justify-between text-left px-5 py-4 font-bold text-darkNavy text-sm sm:text-base">
+                            <span>Is this genuine?</span>
+                            <svg class="accordion-icon w-5 h-5 text-brandGreen shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+                        </button>
+                        <div class="accordion-content px-5">
+                            <p class="text-slate-600 text-sm pb-4 leading-relaxed">
+                                Yes, Vishv Book Publication offers 100% verified remote book writing projects. All project guidelines and payment terms are clearly communicated before you begin.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 2 -->
+                    <div class="accordion-item bg-white rounded-2xl border border-slate-200/70 overflow-hidden shadow-sm">
+                        <button type="button" class="accordion-trigger w-full flex items-center justify-between text-left px-5 py-4 font-bold text-darkNavy text-sm sm:text-base">
+                            <span>How will I receive work?</span>
+                            <svg class="accordion-icon w-5 h-5 text-brandGreen shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+                        </button>
+                        <div class="accordion-content px-5">
+                            <p class="text-slate-600 text-sm pb-4 leading-relaxed">
+                                Once you join our official Telegram channel and connect with our supervisors, your assigned manuscript, templates, and reference instructions are shared digitally.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 3 -->
+                    <div class="accordion-item bg-white rounded-2xl border border-slate-200/70 overflow-hidden shadow-sm">
+                        <button type="button" class="accordion-trigger w-full flex items-center justify-between text-left px-5 py-4 font-bold text-darkNavy text-sm sm:text-base">
+                            <span>How will payment be made?</span>
+                            <svg class="accordion-icon w-5 h-5 text-brandGreen shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+                        </button>
+                        <div class="accordion-content px-5">
+                            <p class="text-slate-600 text-sm pb-4 leading-relaxed">
+                                Payments are transferred directly to your bank account or UPI promptly upon successful verification and approval of your completed project.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 4 -->
+                    <div class="accordion-item bg-white rounded-2xl border border-slate-200/70 overflow-hidden shadow-sm">
+                        <button type="button" class="accordion-trigger w-full flex items-center justify-between text-left px-5 py-4 font-bold text-darkNavy text-sm sm:text-base">
+                            <span>Can students apply?</span>
+                            <svg class="accordion-icon w-5 h-5 text-brandGreen shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+                        </button>
+                        <div class="accordion-content px-5">
+                            <p class="text-slate-600 text-sm pb-4 leading-relaxed">
+                                Absolutely! College students, homemakers, freshers, and working professionals can all apply. No prior writing experience is needed.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 5 -->
+                    <div class="accordion-item bg-white rounded-2xl border border-slate-200/70 overflow-hidden shadow-sm">
+                        <button type="button" class="accordion-trigger w-full flex items-center justify-between text-left px-5 py-4 font-bold text-darkNavy text-sm sm:text-base">
+                            <span>Can I work part-time?</span>
+                            <svg class="accordion-icon w-5 h-5 text-brandGreen shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+                        </button>
+                        <div class="accordion-content px-5">
+                            <p class="text-slate-600 text-sm pb-4 leading-relaxed">
+                                Yes, our projects offer completely flexible working hours. You can write at your own pace and submit within the assigned duration.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 10. Bottom CTA Banner -->
+        <section class="py-10 px-4 bg-white">
+            <div class="max-w-4xl mx-auto relative overflow-hidden rounded-3xl bg-darkNavy p-8 sm:p-12 text-center shadow-2xl">
+                <!-- Subtle Green Gradient Glow -->
+                <div class="absolute -bottom-16 left-1/2 -translate-x-1/2 w-80 h-40 bg-brandGreen/30 blur-3xl rounded-full pointer-events-none"></div>
+                
+                <div class="relative z-10">
+                    <h2 class="text-2xl sm:text-4xl font-black text-white tracking-tight mb-3">
+                        Ready to Start Your First Project?
+                    </h2>
+                    <p class="text-slate-300 text-sm sm:text-base max-w-md mx-auto mb-6">
+                        Join our Telegram channel now and receive complete details.
+                    </p>
+                    <a href="https://t.me/+2DVOtPntjaMyZTM1" target="_blank" rel="noopener noreferrer"
+                       class="inline-flex items-center justify-center gap-2 bg-[#a3e635] hover:bg-[#bef264] active:scale-95 text-darkNavy font-extrabold text-sm sm:text-base px-8 py-3.5 rounded-full shadow-lg shadow-lime-500/20 transition-all">
+                        <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+                        </svg>
+                        <span>Join Telegram</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 11. Footer -->
+    <footer class="bg-slate-50 border-t border-slate-200 py-6 px-4 text-center">
+        <div class="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500 font-medium">
+            <div>© 2025 VISHV BOOK PUBLICATION</div>
+            <div class="inline-flex items-center gap-1.5 text-brandDarkGreen font-semibold">
+                <svg class="w-3.5 h-3.5 text-brandGreen" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                </svg>
+                Trusted Publication Company
+            </div>
+            <div>Design by <span class="font-semibold text-slate-700">BharatX Web Agency</span></div>
+        </div>
+    </footer>
+
+    <!-- Interactive FAQ Script -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const items = document.querySelectorAll('.accordion-item');
+            items.forEach(item => {
+                const trigger = item.querySelector('.accordion-trigger');
+                trigger.addEventListener('click', () => {
+                    const isActive = item.classList.contains('active');
+                    // Close all items
+                    items.forEach(el => el.classList.remove('active'));
+                    // Open clicked item if it wasn't already open
+                    if (!isActive) {
+                        item.classList.add('active');
+                    }
+                });
+            });
+        });
+    </script>
 </body>
 </html>
